@@ -1,0 +1,25 @@
+body {
+background-color: #fffaf7;
+font-family: Arial, sans-serif;
+color: #333333;
+}
+
+h1 {
+color: #a65d70;
+}
+
+h2 {
+color: #805060;
+}
+
+img {
+border-radius: 12px;
+}
+
+a {
+color: #a65d70;
+}
+
+p {
+line-height: 1.6;
+}

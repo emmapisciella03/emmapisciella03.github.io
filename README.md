@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="assets/styles/mystyle.css">
+
 # Welcome to my GitHub!
 ## Hi, I'm Emma Pisciella!
 <br><br>
