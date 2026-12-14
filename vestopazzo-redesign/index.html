@@ -1,0 +1,287 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vestopazzo | Jewellery & Accessories</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    
+<header>
+
+    <div class="announcement-bar">
+        <p id="season-banner">Discover our collections</p>
+    </div>
+
+    <div class="navbar">
+
+        <button id="menu-button"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        aria-controls="side-menu">
+    &#9776;
+</button>
+
+      <a href="index.html" class="logo">
+    <img src="images/Brand_logo.jxl" alt="Vestopazzo">
+</a>
+
+    <div class="nav-icons">
+
+    <button id="search-button" class="search-button"
+            aria-label="Search"
+            aria-expanded="false"
+            aria-controls="search-bar">
+        <span class="search-icon"></span>
+    </button>
+
+    <div id="search-bar" class="search-bar">
+        <input type="search"
+               id="search-input"
+               aria-label="Search products"
+               placeholder="Search...">
+
+        <button id="close-search" aria-label="Close search">
+            &times;
+        </button>
+    </div>
+
+    <a href="https://shop.vestopazzo.it/en/cart"
+   target="_blank"
+   rel="noopener"
+   class="bag-link"
+   aria-label="Shopping bag">
+
+    <svg width="26" height="26"
+         viewBox="0 0 24 24"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="1.3"
+         stroke-linecap="round"
+         stroke-linejoin="round">
+
+        <path d="M4 7H20L21 22H3L4 7Z"/>
+        <path d="M8 9V5A4 4 0 0 1 16 5V9"/>
+
+    </svg>
+
+</a>
+
+</div>
+</div>
+
+</header>
+
+<nav id="side-menu" class="side-menu" inert>
+
+    <button id="close-menu" aria-label="Close menu">
+        &times;
+    </button>
+
+    <a href="index.html">Home</a>
+    <a href="#collections">New collection</a>
+    <a href="https://shop.vestopazzo.it/en/collections/necklaces"
+   target="_blank" rel="noopener">Necklaces</a>
+
+<a href="https://shop.vestopazzo.it/en/collections/bracelets"
+   target="_blank" rel="noopener">Bracelets</a>
+
+<a href="https://shop.vestopazzo.it/en/collections/earrings"
+   target="_blank" rel="noopener">Earrings</a>
+
+<a href="https://shop.vestopazzo.it/en/collections/rings"
+   target="_blank" rel="noopener">Rings</a>
+    <hr>
+
+    <a href="#about">Our story</a>
+    <a href="#contacts">Contact us</a>
+
+</nav>
+
+    <main>
+
+    <section class="hero" id="hero">
+
+        <div class="hero-images">
+            <img src="images/sfondo 1.jpg" alt="Vestopazzo necklaces">
+            <img src="images/sfondo 2.jpg" alt="Vestopazzo bracelets">
+        </div>
+
+        <div class="hero-content">
+
+            <p id="hero-subtitle">NEW COLLECTION</p>
+
+            <h1 id="hero-title">Wear your story.</h1>
+
+            <p id="hero-description">
+                Jewellery that expresses who you are.
+            </p>
+
+            <a href="#collections" class="hero-button">
+                Discover the collection
+            </a>
+
+        </div>
+
+    </section>
+
+<section class="collections" id="collections">
+
+    <p class="section-subtitle">FIND YOUR STYLE</p>
+
+    <h2>Shop by category</h2>
+
+   <div class="category-grid">
+
+    <a href="https://shop.vestopazzo.it/en/collections/necklaces"
+       target="_blank" rel="noopener"
+       class="category" id="necklaces">
+        <img src="images/sfondo 4.avif" alt="Necklaces">
+        <h3>Necklaces</h3>
+    </a>
+
+    <a href="https://shop.vestopazzo.it/en/collections/bracelets"
+       target="_blank" rel="noopener"
+       class="category" id="bracelets">
+        <img src="images/sfondo 6.avif" alt="Bracelets">
+        <h3>Bracelets</h3>
+    </a>
+
+    <a href="https://shop.vestopazzo.it/en/collections/earrings"
+       target="_blank" rel="noopener"
+       class="category" id="earrings">
+        <img src="images/sfondo 5.avif" alt="Earrings">
+        <h3>Earrings</h3>
+    </a>
+
+    <a href="https://shop.vestopazzo.it/en/collections/rings"
+       target="_blank" rel="noopener"
+       class="category" id="rings">
+        <img src="images/sfondo 3 .webp" alt="Rings">
+        <h3>Rings</h3>
+    </a>
+
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+    <div class="about-image">
+        <img src="images/sfondo 7.jpg"
+             alt="Vestopazzo craftsmanship">
+    </div>
+
+    <div class="about-content">
+
+        <p class="section-subtitle">OUR STORY</p>
+
+        <h2>More than just jewellery.</h2>
+
+        <p>
+            Inspired by travel, craftsmanship
+            and the beauty of everyday life.
+            Jewellery that celebrates individuality,
+            creativity and authentic style.
+        </p>
+
+        <a href="https://vestopazzo.it/"
+           target="_blank" rel="noopener"
+           class="about-button">
+            Discover our world
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+    <footer class="footer" id="contacts">
+
+    <h2 class="footer-logo">VESTOPAZZO</h2>
+
+    <div class="footer-grid">
+
+        <div class="footer-column">
+            <h3>Explore</h3>
+
+            <a href="#">Home</a>
+            <a href="#collections">Collections</a>
+            <a href="#about">Our story</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Customer care</h3>
+
+            <a href="https://shop.vestopazzo.it/en/pages/contatti"
+               target="_blank" rel="noopener">
+                Contact us
+            </a>
+
+            <a href="https://shop.vestopazzo.it/policies/privacy-policy"
+               target="_blank" rel="noopener">
+                Privacy policy
+            </a>
+
+            <a href="https://shop.vestopazzo.it/en/pages/condizioni-legali"
+               target="_blank" rel="noopener">
+                Terms & conditions
+            </a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Get in touch</h3>
+
+            <a href="mailto:info@vestopazzo.it">
+                info@vestopazzo.it
+            </a>
+
+            <a href="tel:+390640043001">
+                +39 06 40043001
+            </a>
+
+            <p>Via Alexandre Gustave Eiffel, 100</p>
+            <p>00148 Rome, Italy</p>
+        </div>
+
+    </div>
+
+    <div class="theme-switcher">
+
+    <p>Seasonal editions</p>
+
+    <button type="button" onclick="setTheme('standard')">
+        Standard
+    </button>
+
+    <button type="button" onclick="setTheme('black-friday')">
+        Black Friday
+    </button>
+
+    <button type="button" onclick="setTheme('christmas')">
+        Christmas
+    </button>
+
+</div>
+    <div class="footer-bottom">
+        <p>© 2026 Vestopazzo S.r.l.</p>
+        <p>VAT No. 13347231006 - REA 1440451</p>
+        <p>University redesign project – Unofficial website</p>
+    </div>
+
+</footer>
+
+</body>
+
+</html>
+
+

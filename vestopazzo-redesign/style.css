@@ -1,0 +1,694 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf7f1;
+    color: #292724;
+}
+
+.announcement-bar {
+    background-color: #34382e;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 30px;
+    background-color: white;
+    position: relative;
+}
+
+.logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.logo img {
+    width: 180px;
+    height: auto;
+    display: block;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.navbar button {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;}
+
+
+/* HAMBURGER MENU */
+
+.side-menu {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 300px;
+    max-width: 85vw;
+    height: 100vh;
+    background-color: #faf7f1;
+    padding: 30px;
+    z-index: 1000;
+    overflow-y: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+}
+
+.side-menu.active {
+    transform: translateX(0);
+    box-shadow: 5px 0 20px rgba(0, 0, 0, 0.15);
+}
+
+.side-menu a {
+    text-decoration: none;
+    color: #292724;
+    font-size: 17px;
+}
+
+.side-menu a:hover {
+    color: #777c66;
+}
+
+#close-menu {
+    align-self: flex-end;
+    background: none;
+    border: none;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+/* Search and shopping bag */
+
+.search-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navbar .search-button {
+    font-size: 14px;
+}
+
+.search-icon {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border: 1.5px solid #292724;
+    border-radius: 50%;
+    position: relative;
+    margin-right: 4px;
+}
+
+.search-icon::after {
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 1.5px;
+    background-color: #292724;
+    right: -5px;
+    bottom: -3px;
+    transform: rotate(45deg);
+}
+
+/* Shopping bag */
+
+.bag-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #292724;
+    text-decoration: none;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.bag-link:hover {
+    opacity: 0.6;
+}
+/* Search bar */
+
+.nav-icons {
+    align-items: center;
+}
+
+.search-bar {
+    display: none;
+    align-items: center;
+    gap: 5px;
+}
+
+.search-bar.active {
+    display: flex;
+}
+
+.search-bar input {
+    width: 120px;
+    padding: 5px;
+    font-size: 13px;
+    border: none;
+    border-bottom: 1px solid #292724;
+    background-color: transparent;
+}
+
+#close-search {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Hero section */
+
+.hero {
+    background-color: #faf7f1;
+}
+
+.hero-images {
+    display: flex;
+    width: 90%;
+    max-width: 1000px;
+    margin: 25px auto 0;
+    gap: 15px;
+}
+
+.hero-images img {
+    width: calc(50% - 7.5px);
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-content {
+    text-align: center;
+    padding: 45px 20px;
+    color: #292724;
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: 50px;
+    font-weight: normal;
+    margin: 15px 0;
+}
+
+#hero-subtitle {
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+#hero-description {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #292724;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #777c66;
+}
+
+/* Collections */
+
+.collections {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.section-subtitle {
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.collections h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: normal;
+    margin-bottom: 35px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.category {
+    text-decoration: none;
+    color: #292724;
+}
+
+.category img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.category:hover img {
+    transform: scale(1.03);
+}
+
+.category h3 {
+    font-size: 14px;
+    font-weight: normal;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Our story */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #eae3d8;
+    max-width: 1000px;
+    margin: 40px auto;
+    align-items: center;
+}
+
+.about-image {
+    padding: 25px;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 40px;
+    color: #292724;
+}
+
+.about-content h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: normal;
+    margin: 20px 0;
+}
+
+.about-content p {
+    line-height: 1.8;
+    max-width: 400px;
+}
+
+.about-button {
+    border: 1px solid #292724;
+    color: #292724;
+    padding: 15px 25px;
+    text-decoration: none;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+
+.about-button:hover {
+    background-color: #292724;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content {
+        padding: 40px 20px;
+    }
+}
+
+/* Font dei testi descrittivi e dei pulsanti */
+
+#season-banner,
+#hero-description,
+.hero-button,
+.about-content p:not(.section-subtitle),
+.about-button {
+    font-family: Baskerville, Georgia, serif;
+}
+
+#season-banner {
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+#hero-description {
+    font-size: 20px;
+}
+
+.hero-button,
+.about-button {
+    font-size: 17px;
+}
+
+.about-content p:not(.section-subtitle) {
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+/* Footer */
+
+.footer {
+    background-color: #555b49;
+    color: #faf7f1;
+    padding: 50px 40px 20px;
+}
+
+.footer-logo {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+    letter-spacing: 5px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-column h3 {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.footer-column a,
+.footer-column p {
+    color: #faf7f1;
+    font-size: 14px;
+    text-decoration: none;
+    line-height: 1.5;
+}
+
+.footer-column a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    border-top: 1px solid #858b79;
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+/* Footer compatto */
+
+.footer {
+    padding: 25px 30px 12px;
+    font-family: Baskerville, Georgia, serif;
+}
+
+.footer-logo {
+    font-size: 24px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.footer-grid {
+    max-width: 900px;
+    gap: 20px;
+}
+
+.footer-column {
+    gap: 5px;
+}
+
+.footer-column h3 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.footer-column a,
+.footer-column p {
+    font-family: Baskerville, Georgia, serif;
+    font-size: 14px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.footer-bottom {
+    margin-top: 20px;
+    padding-top: 10px;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.footer-bottom p {
+    margin: 3px 0;
+}
+
+/* Allineamento centrale del footer */
+
+.footer-grid {
+    max-width: 800px;
+    margin: 0 auto;
+    gap: 25px;
+    text-align: center;
+}
+
+.footer-column {
+    align-items: center;
+    text-align: center;
+}
+
+.footer-logo {
+    text-align: center;
+}
+
+.footer-bottom {
+    text-align: center;
+}
+
+/* Black Friday Edition */
+
+body.black-friday {
+    background-color: #171717;
+    color: #faf7f1;
+}
+
+.black-friday .announcement-bar,
+.black-friday #season-banner {
+    background-color: #000000;
+    color: #d4b483;
+}
+
+.black-friday .hero,
+.black-friday .hero-content,
+.black-friday .collections {
+    background-color: #171717;
+    color: #faf7f1;
+}
+
+.black-friday #hero-title {
+    color: #ffffff;
+}
+
+.black-friday #hero-subtitle {
+    color: #d4b483;
+}
+
+.black-friday #hero-description,
+.black-friday .collections h2,
+.black-friday .section-subtitle,
+.black-friday .category,
+.black-friday .category h3 {
+    color: #faf7f1;
+}
+
+.black-friday .about,
+.black-friday .footer {
+    background-color: #292929;
+    color: #faf7f1;
+}
+
+.black-friday .about-content,
+.black-friday .about-content h2,
+.black-friday .about-content p {
+    color: #faf7f1;
+}
+
+.black-friday .hero-button,
+.black-friday .about-button {
+    background-color: #d4b483;
+    color: #171717;
+    border: 1px solid #d4b483;
+}
+
+.black-friday .hero-button:hover,
+.black-friday .about-button:hover {
+    background-color: #faf7f1;
+    color: #171717;
+}
+
+/* Christmas Edition */
+
+body.christmas {
+    background-color: #faf7f1;
+    color: #702d36;
+}
+
+.christmas .announcement-bar,
+.christmas #season-banner {
+    background-color: #702d36;
+    color: #f4dfb8;
+}
+
+.christmas .hero,
+.christmas .hero-content,
+.christmas .collections {
+    background-color: #faf7f1;
+}
+
+.christmas #hero-title,
+.christmas #hero-subtitle,
+.christmas #hero-description,
+.christmas .collections h2,
+.christmas .section-subtitle,
+.christmas .category,
+.christmas .category h3 {
+    color: #702d36;
+}
+
+.christmas .about {
+    background-color: #f0e2d6;
+}
+
+.christmas .about-content,
+.christmas .about-content h2,
+.christmas .about-content p {
+    color: #702d36;
+}
+
+.christmas .hero-button,
+.christmas .about-button {
+    background-color: #702d36;
+    color: #f4dfb8;
+    border: 1px solid #702d36;
+}
+
+.christmas .hero-button:hover,
+.christmas .about-button:hover {
+    background-color: #d4b483;
+    color: #702d36;
+}
+
+.christmas .footer {
+    background-color: #702d36;
+    color: #f4dfb8;
+}
+
+.christmas .footer-column a,
+.christmas .footer-column p {
+    color: #f4dfb8;
+}
+
+.christmas .footer-bottom {
+    border-color: #d4b483;
+}
+
+/* Theme switcher */
+
+.theme-switcher {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin:25px 0 0;
+}
+
+.theme-switcher p {
+    width: 100%;
+    text-align: center;
+    font-family: Baskerville, Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.theme-switcher button {
+    font-family: Baskerville, Georgia, serif;
+    font-size: 13px;
+    padding: 6px 15px;
+    border: 1px solid currentColor;
+    border-radius: 3px;
+    background-color: transparent;
+    color: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.theme-switcher button:hover,
+.theme-switcher button.active {
+    background-color: #faf7f1;
+    color: #292724;
+}
